@@ -1,0 +1,2 @@
+# Small-Office-Network-Infrastructure-Simulation-VLAN-DHCP-ACL-Security-
+A complete end-to-end local area network (LAN) and wireless simulation for a multi-room small office built in Cisco Packet Tracer. The topology covers a workspace with 4 staff PCs, a reception desk with 1 staff PC and guest waiting area, a meeting room, and a manager's office—all connected through a centralized Router-on-a-Stick architecture.
