@@ -13,7 +13,11 @@
 </div>
 
 <br/>
-
+<div align="center">
+  <img src="https://github.com/falhafizh27/Small-Office-Network-Infrastructure-Simulation-VLAN-DHCP-ACL-Security-/blob/main/Capture.PNG?raw=true" alt="Office Network Topology" width="100%"/>
+  <br/>
+  <sub><i>Figure 1: Multi-room Small Office Network Floorplan & Topology in Cisco Packet Tracer</i></sub>
+</div>
 
 A complete end-to-end **Local Area Network (LAN)** and **Wireless** simulation for a multi-room small office built in **Cisco Packet Tracer**. The topology covers a main workspace with **4 staff PCs**, a reception desk with **1 staff PC** and **guest waiting area**, a **meeting room**, and a **manager's office**—all connected through a centralized $\color{#049FD9}{\textsf{Router-on-a-Stick}}$ architecture.
 
